@@ -1,0 +1,11 @@
+﻿## .NET
+bin/
+obj/
+artifacts/
+
+## Visual Studio
+.vs/
+
+## DocFx
+docs/api/
+docs/_site/

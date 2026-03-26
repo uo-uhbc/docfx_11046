@@ -1,0 +1,24 @@
+﻿{
+	"metadata": [
+		{
+			"src": [
+				{
+					"files": [ "src/ReproLib/ReproLib.csproj" ],
+					"src": "../"
+				}
+			],
+			"dest": "api"
+		}
+	],
+	"build": {
+		"content": [
+			{
+				"files": [ "api/**.yml", "api/index.md" ]
+			},
+			{
+				"files": [ "*.md" ]
+			}
+		],
+		"dest": "_site"
+	}
+}
